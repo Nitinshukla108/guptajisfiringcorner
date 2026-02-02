@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "CHAI-V...",
+    "slug": "chai-v",
+    "version": "1.0.0",
+    "icon": "./src/assets/samosa.jpg",
+    "splash": {
+      "image": "./src/assets/samosa.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    }
+  }
+}
